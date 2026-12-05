@@ -33,13 +33,27 @@ const finePointer =
   const mobileMenu = document.getElementById('mobileMenu');
   if (!hamburger || !mobileMenu) return;
 
+  function setMenuOpen(open) {
+    mobileMenu.classList.toggle('open', open);
+    hamburger.setAttribute('aria-expanded', String(open));
+  }
+
   hamburger.addEventListener('click', () => {
-    mobileMenu.classList.toggle('open');
+    setMenuOpen(!mobileMenu.classList.contains('open'));
   });
 
-  window.closeMobile = function () {
-    mobileMenu.classList.remove('open');
-  };
+  mobileMenu.querySelectorAll('a').forEach(link => {
+    link.addEventListener('click', () => setMenuOpen(false));
+  });
+
+  document.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && mobileMenu.classList.contains('open')) {
+      setMenuOpen(false);
+      hamburger.focus();
+    }
+  });
+
+  window.matchMedia('(max-width: 960px)').addEventListener('change', () => setMenuOpen(false));
 })();
 
 /* ================================================================
@@ -417,11 +431,3 @@ const finePointer =
   resize();
   start();
 })();
-
-/* ================================================================
-   UTILITIES
-   ================================================================ */
-window.handleForm = function (e) {
-  e.preventDefault();
-  document.getElementById('form-msg').style.display = 'block';
-};

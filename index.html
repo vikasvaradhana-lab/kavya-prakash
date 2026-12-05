@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="description" content="Kavya Prakash — Molecular Biologist specialising in epigenetics, developmental toxicology and stem cell biology. Uppsala University.">
-<meta name="keywords" content="Kavya Prakash, epigenetics, neurodevelopmental toxicology, Uppsala University, PhD candidate, stem cell, BPA, molecular biology">
+<meta name="keywords" content="Kavya Prakash, epigenetics, neurodevelopmental toxicology, Uppsala University, stem cell, BPA, molecular biology">
 <meta name="theme-color" content="#0a0b0c">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <meta property="og:title" content="Kavya Prakash | Molecular Biologist">
@@ -80,9 +80,9 @@
         <span class="brand-text">Kavya <span>Prakash</span></span>
       </a>
       <ul class="nav-links">
+        <li><a href="#selected-research">Research</a></li>
         <li><a href="#about">Profile</a></li>
         <li><a href="#education">Education</a></li>
-        <li><a href="#experience">Experience</a></li>
         <li><a href="#skills">Expertise</a></li>
         <li><a href="#vision">Research Vision</a></li>
       </ul>
@@ -94,7 +94,7 @@
           <svg class="i btn-icon" aria-hidden="true"><use href="#i-mail"/></svg>
           <span class="btn-label">Contact</span>
         </a>
-        <button class="hamburger" id="hamburger" aria-label="Menu">
+        <button class="hamburger" id="hamburger" aria-label="Menu" aria-controls="mobileMenu" aria-expanded="false">
           <span></span><span></span><span></span>
         </button>
       </div>
@@ -104,11 +104,11 @@
 
 <!-- ── Mobile Menu ── -->
 <div class="mobile-menu" id="mobileMenu">
-  <a href="#about" onclick="closeMobile()">Profile</a>
-  <a href="#education" onclick="closeMobile()">Education</a>
-  <a href="#experience" onclick="closeMobile()">Experience</a>
-  <a href="#skills" onclick="closeMobile()">Expertise</a>
-  <a href="#vision" onclick="closeMobile()">Research Vision</a>
+  <a href="#selected-research">Research</a>
+  <a href="#about">Profile</a>
+  <a href="#education">Education</a>
+  <a href="#skills">Expertise</a>
+  <a href="#vision">Research Vision</a>
 </div>
 
 <main>
@@ -122,24 +122,13 @@
 
   <div class="hero-inner container">
     <div class="hero-text">
-      <div class="hero-status">
-        <span class="dot"></span>
-        <span>Molecular Biologist | Epigenetics | Developmental Toxicology</span>
-      </div>
+      <p class="label hero-role">Molecular biologist · Uppsala, Sweden</p>
       <h1>Kavya <em>Prakash</em></h1>
       <h2 class="hero-theme">Environmental Exposures &amp; Neurodevelopment</h2>
-      <p class="hero-statement">Exploring mechanistic pathways through molecular and stem cell-based models.</p>
-      <p class="hero-summary">M.Sc. graduate in Biology (Immunology and Microbiology) from Uppsala University with experience in stem cell biology, epigenetics, neurodevelopmental toxicology, and transcriptomic data analysis. Skilled in qPCR, pyrosequencing, immunofluorescence, stem cell culture, RNA-seq analysis, and functional genomics. Seeking a PhD position in cell and molecular biology with a focus on disease mechanisms and stem cell-based models.</p>
-      <div class="hero-focus">
-        <span class="focus-tag">Environmental Epigenomics</span>
-        <span class="focus-tag">Stem Cell Models</span>
-        <span class="focus-tag">Endocrine Disruptors</span>
-        <span class="focus-tag">Cortical Neurodevelopment</span>
-      </div>
+      <p class="hero-summary">I use stem cell models and molecular analysis to study how environmental chemicals affect early brain development. I’m seeking PhD opportunities in cell and molecular biology.</p>
       <div class="hero-actions">
-        <a href="cv/Kavya_Prakash_CV.pdf" class="btn btn-primary" download>Download CV</a>
-        <a href="mailto:kavyaprakash0398@gmail.com" class="btn btn-secondary">Collaborate</a>
-        <a href="https://www.linkedin.com/in/kavya-prakash-vks/" target="_blank" rel="noopener" class="btn btn-outline">LinkedIn</a>
+        <a href="#selected-research" class="btn btn-primary">Explore research <span aria-hidden="true">↓</span></a>
+        <a href="cv/Kavya_Prakash_CV.pdf" class="btn btn-secondary" download>Download CV</a>
       </div>
     </div>
 
@@ -157,6 +146,29 @@
     <span class="hb-rule"></span>
     <span class="hb-node"></span>
     <span class="hb-rule"></span>
+  </div>
+</section>
+
+<section id="selected-research" class="section selected-research" aria-labelledby="selected-research-title">
+  <div class="container">
+    <div class="section-header">
+      <h2 id="selected-research-title">Selected research</h2>
+      <a class="research-link" href="#experience">All research experience <span aria-hidden="true">↘</span></a>
+    </div>
+    <div class="research-grid">
+      <article class="research-card">
+        <p class="label">Master’s thesis · Uppsala University</p>
+        <h3>Bisphenols and early forebrain development</h3>
+        <p>I optimized forebrain differentiation in human and mouse embryonic stem cells and examined how BPA and BPF affected early neural markers and cellular stress.</p>
+        <a class="research-link" href="#thesis-project">Read about the thesis <span aria-hidden="true">↘</span></a>
+      </article>
+      <article class="research-card">
+        <p class="label">Independent bioinformatics project</p>
+        <h3>Gene expression in forebrain organoids</h3>
+        <p>I reanalysed public RNA-seq data from valproic acid-exposed organoids and found changes in gene expression across pathways involved in neuronal development.</p>
+        <a class="research-link" href="#rnaseq-project">Read about the analysis <span aria-hidden="true">↘</span></a>
+      </article>
+    </div>
   </div>
 </section>
 
@@ -371,7 +383,7 @@
     </div>
     <div class="exp-grid">
 
-      <article class="exp-card reveal">
+      <article class="exp-card reveal" id="thesis-project">
         <div class="exp-header">
           <div>
             <h3 class="exp-title">Master's Thesis Researcher</h3>
@@ -398,7 +410,7 @@
         </div>
       </article>
 
-      <article class="exp-card reveal">
+      <article class="exp-card reveal" id="rnaseq-project">
         <div class="exp-header">
           <div>
             <h3 class="exp-title">Independent Bioinformatics Project</h3>
@@ -415,7 +427,7 @@
           <li>Performed transcript quantification, differential gene expression analysis, Gene Ontology enrichment, and KEGG pathway analysis using Salmon, DESeq2, and R.</li>
           <li>Identified 7,151 significantly differentially expressed genes (FDR &lt; 0.05), including 1,676 high-confidence DEGs with absolute log<sub>2</sub> fold change greater than 1.</li>
           <li>Observed enrichment of pathways associated with ciliogenesis, neuronal development, synaptic signalling, myelination, and chromatin remodelling.</li>
-          <li>Repository: <a href="https://github.com/kavyaprakash-vks/vpa-forebrain-organoid-rnaseq" target="_blank" rel="noopener">github.com/kavyaprakash-vks/vpa-forebrain-organoid-rnaseq</a></li>
+          <li><a class="research-link" href="https://github.com/kavyaprakash-vks/vpa-forebrain-organoid-rnaseq" target="_blank" rel="noopener">View the analysis on GitHub</a></li>
         </ul>
         <div class="tech-tags">
           <span class="tech-tag">Salmon / DESeq2</span>
@@ -868,56 +880,30 @@
         <div class="label">Get in Touch</div>
         <div class="divider"></div>
         <h2>Let's discuss science</h2>
-        <p>Whether you are a prospective PhD supervisor, a principal investigator, a research coordinator, or a biotechnology recruiter, Kavya welcomes conversations about doctoral programmes, research collaborations, and career opportunities in molecular biology and epigenetics.</p>
-        <div class="contact-links">
-          <a href="mailto:kavyaprakash0398@gmail.com" class="contact-link">
-            <div class="cl-icon"><svg class="i" aria-hidden="true"><use href="#i-mail"/></svg></div>
-            <div>
-              <span class="cl-label">Email</span>
-              <span class="cl-val">kavyaprakash0398@gmail.com</span>
-            </div>
-          </a>
-          <a href="tel:+46769640800" class="contact-link">
-            <div class="cl-icon"><svg class="i" aria-hidden="true"><use href="#i-phone"/></svg></div>
-            <div>
-              <span class="cl-label">Phone · Uppsala, Sweden</span>
-              <span class="cl-val">+46 7696 40 800</span>
-            </div>
-          </a>
-          <a href="https://www.linkedin.com/in/kavya-prakash-vks/" target="_blank" rel="noopener" class="contact-link">
-            <div class="cl-icon cl-icon-in">in</div>
-            <div>
-              <span class="cl-label">LinkedIn</span>
-              <span class="cl-val">linkedin.com/in/kavya-prakash-vks</span>
-            </div>
-          </a>
-        </div>
+        <p>I welcome conversations about PhD opportunities and research collaborations in molecular biology and epigenetics.</p>
       </div>
-      <div class="contact-form reveal">
-        <div class="label">Send a Message</div>
-        <div class="divider"></div>
-        <div class="form-group">
-          <label for="fname">Name</label>
-          <input type="text" id="fname" placeholder="Your name" autocomplete="name">
-        </div>
-        <div class="form-group">
-          <label for="femail">Email</label>
-          <input type="email" id="femail" placeholder="your@email.com" autocomplete="email">
-        </div>
-        <div class="form-group">
-          <label for="fsubject">Subject</label>
-          <input type="text" id="fsubject" placeholder="PhD opportunity / Research collaboration / ...">
-        </div>
-        <div class="form-group">
-          <label for="fmsg">Message</label>
-          <textarea id="fmsg" placeholder="I would like to discuss..."></textarea>
-        </div>
-        <button class="btn btn-primary" onclick="handleForm(event)">
-          Send Message
-        </button>
-        <p id="form-msg" class="form-msg">
-          Thank you! Please email directly at kavyaprakash0398@gmail.com
-        </p>
+      <div class="contact-links">
+        <a href="mailto:kavyaprakash0398@gmail.com" class="contact-link">
+          <div class="cl-icon"><svg class="i" aria-hidden="true"><use href="#i-mail"/></svg></div>
+          <div>
+            <span class="cl-label">Email</span>
+            <span class="cl-val">kavyaprakash0398@gmail.com</span>
+          </div>
+        </a>
+        <a href="tel:+46769640800" class="contact-link">
+          <div class="cl-icon"><svg class="i" aria-hidden="true"><use href="#i-phone"/></svg></div>
+          <div>
+            <span class="cl-label">Phone · Uppsala, Sweden</span>
+            <span class="cl-val">+46 7696 40 800</span>
+          </div>
+        </a>
+        <a href="https://www.linkedin.com/in/kavya-prakash-vks/" target="_blank" rel="noopener" class="contact-link">
+          <div class="cl-icon cl-icon-in">in</div>
+          <div>
+            <span class="cl-label">LinkedIn</span>
+            <span class="cl-val">linkedin.com/in/kavya-prakash-vks</span>
+          </div>
+        </a>
       </div>
     </div>
   </div>
